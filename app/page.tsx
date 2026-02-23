@@ -1,65 +1,55 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="flex flex-1 flex-col items-center justify-center p-6 pt-0 gap-10">
+
+      <div className="flex flex-row w-200 justify-center items-center gap-10 min-h-screen">
+
+        <div className="relative w-full max-w-[400px] aspect-[3/4] overflow-hidden self-center">
+          <Image
+            src="/catrin-headshot.jpeg?v=20260218"
+            alt="photo of catrin"
+            fill
+            sizes="(max-width: 768px) 90vw, 400px"
+            className="object-cover"
+            unoptimized
+          />
+        </div>
+        <div className="flex flex-col gap-10">
+          <p className="text-left font-sans text-[12pt] font-normal">
+            Conversational individual therapy, <br />
+            Couples- and Relationship therapy, <br />
+            Coaching and Crisis management, <br />
+            Guided meditations and stress management visits at workplaces
           </p>
+          <Link href='/about'>Mer om Catrin </Link>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </div>
+      <div className="flex flex-col gap-20">
+        <div className="flex flex-col w-200 justify-center items-left gap-10">
+          <h3 className="font-bold"> Individuell samtalsterapi</h3>
+          <p >
+            Individuell samtalsterapi erbjuder en trygg och avskild plats där du får möjlighet att stanna upp och rikta uppmärksamheten inåt. Kanske befinner du dig i livets mitt och märker att det som tidigare fungerade inte längre räcker. Kanske är du van att prestera, ta ansvar och bära mycket – för andra och för dig själv. Eller så har du gått igenom en livskris eller bär på erfarenheter som fortfarande påverkar hur du mår och lever idag.
+            I terapin står du i centrum. Med närvaro, respekt och varsamhet utforskar vi tillsammans det som känns svårt, det som skaver och det som längtar efter förändring. I din takt får du möjlighet att förstå dig själv på ett djupare plan, bearbeta det som varit och skapa nya, mer hållbara sätt att förhålla dig till dig själv och ditt liv. Terapi kan vara en väg mot ökad trygghet, klarhet och inre styrka – inte genom att pressa fram lösningar, utan genom att ge utrymme för läkning och verklig förändring.
+            Efter vår första session om 60 minuter bestämmer vi regelbundenhet och mål med terapin.
+
+          </p>
+
         </div>
-      </main>
-    </div>
+
+        <div className="flex flex-col w-200 justify-center items-left gap-10">
+          <h3 className="font-bold">Parterapi</h3>
+          <p>
+            Parterapi erbjuder en trygg plats när relationen inte längre känns självklar. Kanske befinner ni er i en kris, fastnar i återkommande konflikter eller upplever att närheten har bleknat. Kanske har tilliten skadats genom otrohet, eller så står ni i ett läge där en av er tvekar på om relationen kan eller vill fortsätta.
+            I parterapin får bådas perspektiv ta plats, utan skuld eller anklagelser. Med stöd av en närvarande och opartisk terapeut skapar vi utrymme för ärliga samtal, ökad förståelse och ett djupare lyssnande – både på varandra och på det som händer inom er själva. Tillsammans utforskar vi relationens mönster, sår och längtan, i en takt som känns trygg för er.
+            Parterapi handlar inte om att snabbt laga det som gått sönder, utan om att förstå vad som hänt och vad som behövs framåt. För vissa par innebär det att hitta tillbaka till varandra, för andra att kunna ta svåra beslut med större klarhet, respekt och omsorg. Oavsett riktning kan terapin bli en plats för läkning, tydlighet och ett mer medvetet sätt att mötas – mitt i det som är svårt.
+            Efter vår första session om 90 minuter bestämmer vi oss för regelbundenhet av våra möten och hur ni arbetar och möter varandra mellan sessionerna.
+          </p>
+
+        </div>
+      </div>
+    </main>
   );
 }

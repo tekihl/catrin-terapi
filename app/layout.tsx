@@ -1,15 +1,59 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
+import { Banner } from "./components/Banner";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const geist = Geist({
   subsets: ["latin"],
+  variable: "--font-geist-sans",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const junicode = localFont({
+  src: [
+    {
+      path: "../public/fonts/junicode/junicode-light.otf",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/junicode/junicode-lightitalic.otf",
+      weight: "300",
+      style: "italic",
+    },
+    {
+      path: "../public/fonts/junicode/junicode-regular.otf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/junicode/junicode-italic.otf",
+      weight: "400",
+      style: "italic",
+    },
+    {
+      path: "../public/fonts/junicode/junicode-medium.otf",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/junicode/junicode-mediumitalic.otf",
+      weight: "500",
+      style: "italic",
+    },
+    {
+      path: "../public/fonts/junicode/junicode-bold.otf",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/junicode/junicode-bolditalic.otf",
+      weight: "700",
+      style: "italic",
+    },
+  ],
+  variable: "--font-junicode",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -24,10 +68,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body className={`${geist.variable} ${junicode.variable} antialiased`}>
+        <div className="flex flex-col ">
+
+          <Banner />
+          {children}
+        </div>
       </body>
     </html>
   );
